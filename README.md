@@ -1,5 +1,3 @@
-CatGPT: chat gpt but scuffed
-
 Dependencies: Foundation Models (Go to settings and make sure Apple Intelligence is downloaded and enabled, some versions may not support Apple Intelligence)
 
 Uses built in Apple Intelligence language model and meowfacts API.
